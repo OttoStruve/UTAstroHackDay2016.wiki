@@ -5,3 +5,5 @@ Sign up here with your name and any links you want to include.
 - [Kyle Kaplan](http://www.as.utexas.edu/~kfkaplan) [![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)](http://github.com/kfkaplan/)
 
 - [Yao-Lun Yang](http://www.as.utexas.edu/~yaolun) [![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)](http://github.com/yaolun/)
+
+- [Keaton Bell](http://www.as.utexas.edu/~keatonb) (maybe) [![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)](http://github.com/keatonb/)
