@@ -7,3 +7,5 @@ Sign up here with your name and any links you want to include.
 - [Yao-Lun Yang](http://www.as.utexas.edu/~yaolun) [![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)](http://github.com/yaolun/)
 
 - [Keaton Bell](http://www.as.utexas.edu/~keatonb) (maybe) [![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)](http://github.com/keatonb/)
+
+- [Jacob Hummel](http://www.as.utexas.edu/~jhummel) [![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)](http://github.com/hummel/)
