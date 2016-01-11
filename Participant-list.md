@@ -11,3 +11,5 @@ Sign up here with your name and any links you want to include.
 - [Jacob Hummel](http://www.as.utexas.edu/~jhummel) [![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)](http://github.com/hummel/)
 
 - [Aaron Smith](http://www.as.utexas.edu/~asmith) [![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)](http://github.com/astrosmith/)
+
+- [Alex Fitts](http://www.as.utexas.edu/~afitts)[![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)](http://github.com/lcdmsoundsystem/)
