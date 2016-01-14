@@ -8,7 +8,7 @@ Hack day events are already popular in many domains and are increasingly popular
 
 Here is a list of astronomy hacking events in the last year
 
-[Janurary 2015 UT hack day](https://github.com/OttoStruve/UTAstroHackDay2015)
+[January 2015 UT hack day](https://github.com/OttoStruve/UTAstroHackDay2015)
 
 [March 2015 UT hack day](https://github.com/OttoStruve/sxsHACK)
 
