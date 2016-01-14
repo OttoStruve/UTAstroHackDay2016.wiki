@@ -15,3 +15,5 @@ Sign up here with your name and any links you want to include.
 - [Alex Fitts](http://www.as.utexas.edu/~afitts) [![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)](http://github.com/lcdmsoundsystem/)
 
 - [Ivan Ramirez](http://www.as.utexas.edu/~ivan) [![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)](http://github.com/astrochasqui/)
+
+- [Sam Factor](http://sfxfactor.github.io) [![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)](http://github.com/sfxfactor/)
