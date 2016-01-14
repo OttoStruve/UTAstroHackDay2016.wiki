@@ -18,4 +18,4 @@ Sign up here with your name and any links you want to include.
 
 - [Sam Factor](http://sfxfactor.github.io) [![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)](http://github.com/sfxfactor/)
 
-- [Brian Mulligan (maybe)] [![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)](http://github.com/astrobit/)
+- [Brian Mulligan](maybe) [![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)](http://github.com/astrobit/)
