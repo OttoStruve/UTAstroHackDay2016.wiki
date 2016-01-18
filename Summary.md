@@ -1,0 +1,32 @@
+This page holds a summary of the hack day, including projects started/completed, things that were learned, and selling points for future hack days.
+
+# Projects
+
+The following projects were worked on. Indicate the progress you made, and include everyone you remember who helped work on it.
+
+- **Markov Chain Crown Call ([kevin](https://github.com/kgullikson88))**: This was just a fun little project, but I compiled ~100 old crown call emails into a corpus for the markov chain model, which then generated random text.
+
+- **Packaged and Organized my old python scripts to make them more easily installable/usable by others ([kevin](https://github.com/kgullikson88))**: I use a large and unorganized [repository](https://github.com/kgullikson88/General) as a library that much of my code calls upon. The problem with this is that it uses a custom PYTHONPATH and requires several packages that are not specified anywhere. This makes it very difficult to include analysis code in my scientific papers, thereby hurting its reproducibility.  During the hack day, I compiled them all into a [new repository](https://github.com/kgullikson88/gullikson-scripts) that is much more organized, and more importantly includes a `setup.py` script to make the repository easily installable. I was not able to document the code very well, or get it onto the pypi server for absolutely painless installation.
+
+# Lessons learned
+
+- anaconda python is great (somebody fill out)
+- ipython/jupyter notebooks are great (somebody fill out)
+
+
+# Reasons to attend the next hack day
+(in no particular order)
+
+1. Collaboration: Even if you are working on your own project, if you run into a problem the first step can be to ask if anyone can help rather than googling the issue. This generally leads to a much faster solution.
+
+2. Side project completion: You can work on that little side project that you have been meaning to do forever but just can't find the time.
+
+
+# Why weren't you at hack day?
+Reasons we have heard, and why they might be silly.
+
+- "I have to work on my paper/project." Great! Do that in a collaborative environment. Ask for help rewording something. Ask people how a figure looks. Maybe even gain a new collaborator who knows how to do your analysis in a better way.
+
+- "I don't think I could help with a project." 
+  1. Yes you can. Stop letting imposter syndrome get to you. You don't have to spend 3 hours writing code and submitting a pull request to help. You just have to be there at the right time when someone else asks "does anyone know what X means?"
+  2. See "I have to work on my paper/project." Working alone is fine too, and doing so in a new and collaborative environment will probably help.
