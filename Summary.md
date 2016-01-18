@@ -1,5 +1,7 @@
 This page holds a summary of the hack day, including projects started/completed, things that were learned, and selling points for future hack days.
 
+Total number of git commits: 32 (**everyone update this!**)
+
 # Projects
 
 The following projects were worked on. Indicate the progress you made, and include everyone you remember who helped work on it.
