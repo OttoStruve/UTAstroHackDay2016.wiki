@@ -36,3 +36,5 @@ Reasons we have heard, and why they might be silly.
 - "I don't think I could help with a project." 
   1. Yes you can. Stop letting imposter syndrome get to you. You don't have to spend 3 hours writing code and submitting a pull request to help. You just have to be there at the right time when someone else asks "does anyone know what X means?"
   2. See "I have to work on my paper/project." Working alone is fine too, and doing so in a new and collaborative environment will probably help.
+
+- "I have a meeting from 11-12 and a telecon from 2-3." As the name implies, Hack Day is a whole day thing, but you don't have to be there the entire time.
