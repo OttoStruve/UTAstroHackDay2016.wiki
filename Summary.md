@@ -1,6 +1,6 @@
 This page holds a summary of the hack day, including projects started/completed, things that were learned, and selling points for future hack days.
 
-Total number of git commits: 32 (**everyone update this!**)
+Total number of git commits: 32 + 6 (**everyone update this!**)
 
 # Projects
 
@@ -10,11 +10,13 @@ The following projects were worked on. Indicate the progress you made, and inclu
 
 - **Packaged and Organized my old python scripts to make them more easily installable/usable by others ([kevin](https://github.com/kgullikson88))**: I use a large and unorganized [repository](https://github.com/kgullikson88/General) as a library that much of my code calls upon. The problem with this is that it uses a custom PYTHONPATH and requires several packages that are not specified anywhere. This makes it very difficult to include analysis code in my scientific papers, thereby hurting its reproducibility.  During the hack day, I compiled them all into a [new repository](https://github.com/kgullikson88/gullikson-scripts) that is much more organized, and more importantly includes a `setup.py` script to make the repository easily installable. I was not able to document the code very well, or get it onto the pypi server for absolutely painless installation.
 
+- **q2 Tutorial, part 6 ([ivan](https://github.com/astroChasqui))**: I have a Python package that facilitates working with MOOG as well as isochrones for stellar parameter determination, an all-in-one sort-of package. This code has a (tutorial)[https://github.com/astroChasqui/q2_tutorial], which before Hack Day had only a description of the MOOG-related functionality. I began writing a new part to this tutorial, which describes the isochrone implementation. I also recruited three new more users of my code.
+
 # Lessons learned
 
 - anaconda python is great (somebody fill out)
 - ipython/jupyter notebooks are great (somebody fill out)
-
+- GitHub is great
 
 # Reasons to attend the next hack day
 (in no particular order)
@@ -22,6 +24,8 @@ The following projects were worked on. Indicate the progress you made, and inclu
 1. Collaboration: Even if you are working on your own project, if you run into a problem the first step can be to ask if anyone can help rather than googling the issue. This generally leads to a much faster solution.
 
 2. Side project completion: You can work on that little side project that you have been meaning to do forever but just can't find the time.
+
+3. Learn what's out there: We come up with very similar ideas all the time, so it's very likely that someone else has already done what you need, or knows that there is already a tool that will save you a lot of time.
 
 
 # Why weren't you at hack day?
