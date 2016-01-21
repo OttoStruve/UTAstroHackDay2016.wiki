@@ -16,9 +16,10 @@ The following projects were worked on. Indicate the progress you made, and inclu
 
 # Lessons learned
 
-- anaconda python is great (somebody fill out)
-- ipython/jupyter notebooks are great (somebody fill out)
-- GitHub is great
+- Anaconda is great for managing your python installation.  Makes installing/upgrading/downgrading packages much, much easier, especially for things like scipy, which include compiled code under the hood.
+- IPython/Jupyter notebooks are amazing. They allow you to keep all your documentation, scripts, and the plots generated in one place.  They're the perfect solution for keeping a digital lab notebook.
+- GitHub is great. Collaborating via pull requests is _WAY_ easier than expected.
+- Collaboration is great.  Got done in ~4 hours what would have easily taken 2+ days on my own.
 
 # Reasons to attend the next hack day
 (in no particular order)
@@ -39,4 +40,4 @@ Reasons we have heard, and why they might be silly.
   1. Yes you can. Stop letting imposter syndrome get to you. You don't have to spend 3 hours writing code and submitting a pull request to help. You just have to be there at the right time when someone else asks "does anyone know what X means?"
   2. See "I have to work on my paper/project." Working alone is fine too, and doing so in a new and collaborative environment will probably help.
 
-- "I have a meeting from 11-12 and a telecon from 2-3." As the name implies, Hack Day is a whole day thing, but you don't have to be there the entire time.
+- "I have a meeting from 11-12 and a telecon from 2-3." As the name implies, Hack Day is a whole day thing, but you don't have to be there the entire time. Several attendees did this, in fact.
