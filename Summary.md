@@ -12,6 +12,8 @@ The following projects were worked on. Indicate the progress you made, and inclu
 
 - **q2 Tutorial, part 6 ([ivan](https://github.com/astroChasqui))**: I have a Python package that facilitates working with MOOG as well as isochrones for stellar parameter determination, an all-in-one sort-of package. This code has a [tutorial](https://github.com/astroChasqui/q2_tutorial), which before Hack Day had only a description of the MOOG-related functionality. I began writing a new part to this tutorial, one which describes the isochrone implementation. I also recruited three new more users of this code!
 
+- **Packaged up the pyGadget library and set up [Sphinx auto-documentation](http://www.sphinx-doc.org/en/stable/) ([Jacob](https://github.com/hummel))**: I have been developing a toolkit for analyzing [GADGET](http://wwwmpa.mpa-garching.mpg.de/gadget/html/index.html) simulation data in python using pandas dataframes, which I've been calling [pyGadget](https://github.com/hummel/pyGadget).  The library handles extracting fields of interest from a simulation snapshot while coherently dealing with conversions from comoving to physical units, factors of the Hubble constant, and coordinate transformations. These are basic and universal problems encountered by people trying to analyze GADGET data; automating the process makes it much faster to get down to the actual business of doing science.  I also made a demo to show Jason how to visualize SPH particle data within this framework, and recruited Aaron to help me package everything and set up documentation.
+
 # Lessons learned
 
 - anaconda python is great (somebody fill out)
